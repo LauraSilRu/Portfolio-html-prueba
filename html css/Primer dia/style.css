@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300&display=swap');
+
+body {
+font-family: 'Open Sans', sans-serif;
+}
+header {
+    height: 100vh;
+    background-image: url(./apple\ prueba/apple-pie.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 48px;
+}
+.recipe {
+    align-items: center;
+    width: 80%;
+}
+h3 {
+font-size: 20px;
+}
+.primera {
+
+}
